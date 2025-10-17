@@ -2,8 +2,8 @@ import json
 import requests
 
 # Supabase configuration
-SUPABASE_URL = "https://ncfqyasvfvrtpoaqfegl.supabase.co"
-SUPABASE_SERVICE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5jZnF5YXN2ZnZydHBvYXFmZWdsIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1NTc0OTk4NCwiZXhwIjoyMDcxMzI1OTg0fQ.gI93xKPdJ6L8HsW0s0m0v2kHUF7UQs4RgdF8VJgSHc8"  # This is a placeholder - we need the actual service role key
+SUPABASE_URL = 
+SUPABASE_SERVICE_KEY =  # This is a placeholder - we need the actual service role key
 
 # Read tools data
 with open('tools_for_insertion.json', 'r') as f:
